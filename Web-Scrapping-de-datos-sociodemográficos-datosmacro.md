@@ -11,5 +11,4 @@ Descripción documentos:
 Enlace a zenodo:
 
 * https://zenodo.org/deposit/4657519
-
 * DOI: 10.5281/zenodo.4657519
