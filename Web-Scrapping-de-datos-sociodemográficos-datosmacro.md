@@ -6,7 +6,7 @@ Autores:
 Descripción documentos:
 
 * web_scrapper_DM: Código en python para descargar la información
-* Práctica 1 respuestas: respuestas a las preguntas de la práctica
+* Practica_Web_scraping_DM.pdf: respuestas a las preguntas de la práctica
 
 Enlace a zenodo:
 
